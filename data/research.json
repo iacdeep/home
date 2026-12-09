@@ -1,19 +1,84 @@
 {
   "since": "2024-01-01",
-  "lastChecked": "2026-11-25",
+  "lastChecked": "2026-12-09",
   "papers": [
+    {
+      "id": "2611.36654",
+      "title": "Learning the cosmic-ray background of Imaging Atmospheric Cherenkov Telescopes with normalizing flows for simulation-based inference",
+      "url": "https://arxiv.org/abs/2611.36654",
+      "doi": "10.48550/arXiv.2611.36654",
+      "journal": "arXiv e-prints",
+      "firstPosted": "2026-11-26",
+      "year": 2026,
+      "firstAuthors": [
+        "Eckner, Christopher",
+        "Calore, Francesca",
+        "Martín Camalich, Jorge"
+      ],
+      "authorCount": 5,
+      "matches": [
+        {
+          "id": "christopher-eckner",
+          "position": 1
+        },
+        {
+          "id": "jorge-camalich",
+          "position": 3
+        }
+      ],
+      "tags": [
+        "Neural networks",
+        "Generative models",
+        "Simulation-based inference",
+        "Bayesian inference"
+      ],
+      "summary": "",
+      "selection": "automatic",
+      "sources": [
+        "https://arxiv.org/abs/2611.36654"
+      ]
+    },
+    {
+      "id": "2611.34458",
+      "title": "Very fast 2D inversions of Stokes profiles using neural emulators",
+      "url": "https://arxiv.org/abs/2611.34458",
+      "doi": "10.48550/arXiv.2611.34458",
+      "journal": "arXiv e-prints",
+      "firstPosted": "2026-11-25",
+      "year": 2026,
+      "firstAuthors": [
+        "Asensio Ramos, A.",
+        "de la Cruz Rodriguez, J.",
+        "Kuckein, C."
+      ],
+      "authorCount": 5,
+      "matches": [
+        {
+          "id": "andres-asensio-ramos",
+          "position": 1
+        }
+      ],
+      "tags": [
+        "Neural networks"
+      ],
+      "summary": "",
+      "selection": "automatic",
+      "sources": [
+        "https://arxiv.org/abs/2611.34458"
+      ]
+    },
     {
       "id": "2611.30416",
       "title": "Luminosity function of millisecond pulsars in globular clusters from their gamma-ray emission",
       "url": "https://arxiv.org/abs/2611.30416",
-      "doi": "",
-      "journal": "",
+      "doi": "10.48550/arXiv.2611.30416",
+      "journal": "arXiv e-prints",
       "firstPosted": "2026-11-23",
       "year": 2026,
       "firstAuthors": [
-        "Francesca Calore",
-        "Christopher Eckner",
-        "Silvia Manconi"
+        "Calore, Francesca",
+        "Eckner, Christopher",
+        "Manconi, Silvia"
       ],
       "authorCount": 5,
       "matches": [
