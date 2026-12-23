@@ -1,13 +1,55 @@
 {
-  "checked": "2026-12-09",
+  "checked": "2026-12-23",
   "sources": {
     "arxiv": "complete",
     "ads": "complete"
   },
-  "uniqueRecords": 2143,
-  "eligibleAuthorRecords": 142,
-  "selectedPapers": 87,
+  "uniqueRecords": 2178,
+  "eligibleAuthorRecords": 144,
+  "selectedPapers": 88,
   "screened": [
+    {
+      "id": "2612.35438",
+      "title": "Probing Axions, Dark Photons and Gravitational Waves with the Tenerife Microwave Spectrometer",
+      "url": "https://arxiv.org/abs/2612.35438",
+      "included": false,
+      "reason": "No explicit qualifying method found in title/abstract",
+      "matches": [
+        {
+          "id": "jorge-camalich",
+          "position": 3
+        }
+      ],
+      "firstAuthors": [
+        "Terol Calvo, Jorge",
+        "Fernández Torreiro, Mateo",
+        "Martín Camalich, Jorge"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.35438"
+      ]
+    },
+    {
+      "id": "2612.16359",
+      "title": "Can p-modes reproduce the statistical properties of decayless kink oscillations? I. Bayesian approach",
+      "url": "https://arxiv.org/abs/2612.16359",
+      "included": true,
+      "reason": "Explicit method terms in title/abstract",
+      "matches": [
+        {
+          "id": "inigo-arregui",
+          "position": 2
+        }
+      ],
+      "firstAuthors": [
+        "Zhong, Sihui",
+        "Arregui, Iñigo",
+        "Van Doorsselaere, Tom"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.16359"
+      ]
+    },
     {
       "id": "2611.37658",
       "title": "Searching for axions from the Galactic nuclear star cluster with NuSTAR",
@@ -2338,27 +2380,6 @@
       ]
     },
     {
-      "id": "2026cosp...46.2341Z",
-      "title": "Signatures of nonlinear damping of kink oscillations by Kelvin-Helmholtz instability-induced turbulence",
-      "url": "https://ui.adsabs.harvard.edu/abs/2026cosp...46.2341Z",
-      "included": false,
-      "reason": "No explicit qualifying method found in title/abstract",
-      "matches": [
-        {
-          "id": "inigo-arregui",
-          "position": 3
-        }
-      ],
-      "firstAuthors": [
-        "Zhong, Sihui",
-        "Hillier, Andrew",
-        "Arregui, Inigo"
-      ],
-      "sources": [
-        "https://ui.adsabs.harvard.edu/abs/2026cosp...46.2341Z"
-      ]
-    },
-    {
       "id": "2026cosp...46.2185S",
       "title": "Ellerman bomb plasma properties inferred from IRIS/SST co-observations.",
       "url": "https://ui.adsabs.harvard.edu/abs/2026cosp...46.2185S",
@@ -2416,6 +2437,27 @@
       ],
       "sources": [
         "https://ui.adsabs.harvard.edu/abs/2026cosp...46.2212D"
+      ]
+    },
+    {
+      "id": "2026cosp...46.2341Z",
+      "title": "Signatures of nonlinear damping of kink oscillations by Kelvin-Helmholtz instability-induced turbulence",
+      "url": "https://ui.adsabs.harvard.edu/abs/2026cosp...46.2341Z",
+      "included": false,
+      "reason": "No explicit qualifying method found in title/abstract",
+      "matches": [
+        {
+          "id": "inigo-arregui",
+          "position": 3
+        }
+      ],
+      "firstAuthors": [
+        "Zhong, Sihui",
+        "Hillier, Andrew",
+        "Arregui, Inigo"
+      ],
+      "sources": [
+        "https://ui.adsabs.harvard.edu/abs/2026cosp...46.2341Z"
       ]
     },
     {
@@ -2749,6 +2791,27 @@
       ]
     },
     {
+      "id": "2024eas..conf.1829A",
+      "title": "Exploring the role of galaxy interactions in fuelling active galactic nuclei: mergers, star formation, and supermassive black hole accretion",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1829A",
+      "included": true,
+      "reason": "Explicit method terms in title/abstract",
+      "matches": [
+        {
+          "id": "marc-huertas-company",
+          "position": 3
+        }
+      ],
+      "firstAuthors": [
+        "Avirett-Mackenzie, Mathilda",
+        "Villforth, Carolin",
+        "Huertas-Company, Marc"
+      ],
+      "sources": [
+        "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1829A"
+      ]
+    },
+    {
       "id": "2024eas..conf..226I",
       "title": "Deriving Star Formation Histories of Galaxies from Spectra with Simulation-based Inference",
       "url": "https://ui.adsabs.harvard.edu/abs/2024eas..conf..226I",
@@ -2791,27 +2854,6 @@
       ],
       "sources": [
         "https://ui.adsabs.harvard.edu/abs/2024eas..conf...74S"
-      ]
-    },
-    {
-      "id": "2024eas..conf.1948A",
-      "title": "Constraining in-situ vs. ex-situ stellar mass in nearby galaxies with simulation-based inference",
-      "url": "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1948A",
-      "included": true,
-      "reason": "Explicit method terms in title/abstract",
-      "matches": [
-        {
-          "id": "marc-huertas-company",
-          "position": 3
-        }
-      ],
-      "firstAuthors": [
-        "Angeloudi, Eirini",
-        "Falcón-Barroso, Jesús",
-        "Huertas-Company, Marc"
-      ],
-      "sources": [
-        "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1948A"
       ]
     },
     {
@@ -2879,30 +2921,9 @@
       ]
     },
     {
-      "id": "2024eas..conf..288S",
-      "title": "Constraining gas metal mixing strength in simulations using observations of the Milky Way's disc",
-      "url": "https://ui.adsabs.harvard.edu/abs/2024eas..conf..288S",
-      "included": false,
-      "reason": "No explicit qualifying method found in title/abstract",
-      "matches": [
-        {
-          "id": "jorge-sarrato-alos",
-          "position": 1
-        }
-      ],
-      "firstAuthors": [
-        "Sarrato-Alós, Jorge",
-        "Brook, Christopher",
-        "Di Cintio, Arianna"
-      ],
-      "sources": [
-        "https://ui.adsabs.harvard.edu/abs/2024eas..conf..288S"
-      ]
-    },
-    {
-      "id": "2024eas..conf.1444S",
-      "title": "Ellerman Bomb detection in SST and SDO observations with Deep Learning",
-      "url": "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1444S",
+      "id": "2024cosp...45.2023M",
+      "title": "Enhancing the interpretation of spectropolarimetric observations using machine learning",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024cosp...45.2023M",
       "included": true,
       "reason": "Explicit method terms in title/abstract",
       "matches": [
@@ -2912,12 +2933,12 @@
         }
       ],
       "firstAuthors": [
-        "Soler Poquet, Ignasi Josep",
-        "Rouppe van der Voort, Luc",
-        "Díaz Baso, Carlos José"
+        "Milic, Ivan",
+        "Gafeira, Ricardo",
+        "Diaz Baso, Carlos Jose"
       ],
       "sources": [
-        "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1444S"
+        "https://ui.adsabs.harvard.edu/abs/2024cosp...45.2023M"
       ]
     },
     {
@@ -2942,30 +2963,9 @@
       ]
     },
     {
-      "id": "2024cosp...45.2023M",
-      "title": "Enhancing the interpretation of spectropolarimetric observations using machine learning",
-      "url": "https://ui.adsabs.harvard.edu/abs/2024cosp...45.2023M",
-      "included": true,
-      "reason": "Explicit method terms in title/abstract",
-      "matches": [
-        {
-          "id": "carlos-diaz-baso",
-          "position": 3
-        }
-      ],
-      "firstAuthors": [
-        "Milic, Ivan",
-        "Gafeira, Ricardo",
-        "Diaz Baso, Carlos Jose"
-      ],
-      "sources": [
-        "https://ui.adsabs.harvard.edu/abs/2024cosp...45.2023M"
-      ]
-    },
-    {
-      "id": "2024eas..conf.1829A",
-      "title": "Exploring the role of galaxy interactions in fuelling active galactic nuclei: mergers, star formation, and supermassive black hole accretion",
-      "url": "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1829A",
+      "id": "2024eas..conf.1948A",
+      "title": "Constraining in-situ vs. ex-situ stellar mass in nearby galaxies with simulation-based inference",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1948A",
       "included": true,
       "reason": "Explicit method terms in title/abstract",
       "matches": [
@@ -2975,12 +2975,12 @@
         }
       ],
       "firstAuthors": [
-        "Avirett-Mackenzie, Mathilda",
-        "Villforth, Carolin",
+        "Angeloudi, Eirini",
+        "Falcón-Barroso, Jesús",
         "Huertas-Company, Marc"
       ],
       "sources": [
-        "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1829A"
+        "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1948A"
       ]
     },
     {
@@ -3002,6 +3002,48 @@
       ],
       "sources": [
         "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1858B"
+      ]
+    },
+    {
+      "id": "2024eas..conf.1444S",
+      "title": "Ellerman Bomb detection in SST and SDO observations with Deep Learning",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1444S",
+      "included": true,
+      "reason": "Explicit method terms in title/abstract",
+      "matches": [
+        {
+          "id": "carlos-diaz-baso",
+          "position": 3
+        }
+      ],
+      "firstAuthors": [
+        "Soler Poquet, Ignasi Josep",
+        "Rouppe van der Voort, Luc",
+        "Díaz Baso, Carlos José"
+      ],
+      "sources": [
+        "https://ui.adsabs.harvard.edu/abs/2024eas..conf.1444S"
+      ]
+    },
+    {
+      "id": "2024eas..conf..288S",
+      "title": "Constraining gas metal mixing strength in simulations using observations of the Milky Way's disc",
+      "url": "https://ui.adsabs.harvard.edu/abs/2024eas..conf..288S",
+      "included": false,
+      "reason": "No explicit qualifying method found in title/abstract",
+      "matches": [
+        {
+          "id": "jorge-sarrato-alos",
+          "position": 1
+        }
+      ],
+      "firstAuthors": [
+        "Sarrato-Alós, Jorge",
+        "Brook, Christopher",
+        "Di Cintio, Arianna"
+      ],
+      "sources": [
+        "https://ui.adsabs.harvard.edu/abs/2024eas..conf..288S"
       ]
     },
     {

@@ -1,7 +1,36 @@
 {
   "since": "2024-01-01",
-  "lastChecked": "2026-12-09",
+  "lastChecked": "2026-12-23",
   "papers": [
+    {
+      "id": "2612.16359",
+      "title": "Can p-modes reproduce the statistical properties of decayless kink oscillations? I. Bayesian approach",
+      "url": "https://arxiv.org/abs/2612.16359",
+      "doi": "10.48550/arXiv.2612.16359",
+      "journal": "arXiv e-prints",
+      "firstPosted": "2026-12-10",
+      "year": 2026,
+      "firstAuthors": [
+        "Zhong, Sihui",
+        "Arregui, Iñigo",
+        "Van Doorsselaere, Tom"
+      ],
+      "authorCount": 3,
+      "matches": [
+        {
+          "id": "inigo-arregui",
+          "position": 2
+        }
+      ],
+      "tags": [
+        "Bayesian inference"
+      ],
+      "summary": "",
+      "selection": "automatic",
+      "sources": [
+        "https://arxiv.org/abs/2612.16359"
+      ]
+    },
     {
       "id": "2611.36654",
       "title": "Learning the cosmic-ray background of Imaging Atmospheric Cherenkov Telescopes with normalizing flows for simulation-based inference",
